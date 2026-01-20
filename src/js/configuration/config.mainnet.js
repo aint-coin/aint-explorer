@@ -1,4 +1,4 @@
-const nodeUrl = 'https://nodes.aintchain.com';
+const nodeUrl = 'https://node1.aintcoin.org';
 
 export default {
     networkId: 'mainnet',
