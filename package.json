@@ -14,7 +14,8 @@
         "app:prod": "webpack --mode production --config=webpack.config.js",
         "test": "jest",
         "build:dev": "yarn app:dev",
-        "build:prod": "yarn app:prod"
+        "build:prod": "yarn app:prod",
+        "build:gh-pages": "bash scripts/build-gh-pages.sh"
     },
     "dependencies": {
         "@babel/runtime": "^7.3.4",
